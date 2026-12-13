@@ -1,3 +1,13 @@
+- name: Workgrade
+  description: >-
+    Tests whether agents can reconcile changing records in finance, construction, hospitality and operations. The scorer checks the final state and can zero a task for acting without approval.
+  category: general capabilities
+  date: 2026-12-11
+  links:
+    github: https://github.com/WorkgradeAI/workgrade-benchmarks
+    website: https://workgrade.org/
+    huggingface: https://huggingface.co/datasets/Cryptojim/workgrade
+
 - name: τ²-bench
   description: >-
     Evaluates agents in dual-control settings where both the agent and user modify shared state, exposing coordination and communication failures.
