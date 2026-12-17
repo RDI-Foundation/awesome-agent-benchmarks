@@ -732,3 +732,12 @@
     paper: https://arxiv.org/abs/2207.01206
     github: https://github.com/princeton-nlp/webshop
     website: https://webshop-pnlp.github.io
+
+
+- name: WorldConsistMem
+  description: >-
+    Evaluates cross-query consistency and temporal reasoning over evolving synthetic worlds, with 825 smoke and 7,140 scaled queries. Public gold labels and pilot validation limit its use as a hidden test.
+  category: memory
+  links:
+    github: https://github.com/MonikaDvorackova/worldconsistmem-experiments
+    huggingface: https://huggingface.co/datasets/MonikaDvorackova/WorldConsistMem
