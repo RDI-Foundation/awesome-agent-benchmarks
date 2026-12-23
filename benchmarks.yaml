@@ -1,3 +1,15 @@
+- name: Workgrade
+  description: >-
+    Tests how agents handle changing records in finance, construction, hospitality and operations. The AgentBeats edition checks whether agents choose the right approval, quantity and action on 15 jobs under five conditions.
+  category: general capabilities
+  date: 2026-12-11
+  links:
+    github: https://github.com/WorkgradeAI/workgrade-benchmarks
+    website: https://workgrade.org/
+    huggingface: https://huggingface.co/datasets/Cryptojim/workgrade
+    report: https://doi.org/10.5281/zenodo.25171141
+    agentbeats: https://agentbeats.dev/CryptoJym/workgrade-changing-instructions
+
 - name: τ²-bench
   description: >-
     Evaluates agents in dual-control settings where both the agent and user modify shared state, exposing coordination and communication failures.
