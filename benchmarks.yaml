@@ -732,3 +732,25 @@
     paper: https://arxiv.org/abs/2207.01206
     github: https://github.com/princeton-nlp/webshop
     website: https://webshop-pnlp.github.io
+
+- name: RelayBench
+  description: >-
+    Evaluates multi-agent coding handoffs across isolated Docker stages,
+    measuring invariant preservation, HANDOFF.md contract quality, and
+    cross-stage test survival across models and agent CLIs.
+  category: coding
+  date: 2026-12-21
+  links:
+    github: https://github.com/Tbench-AI/relaybench
+    website: https://relay.tbench.in
+
+- name: Redbox
+  description: >-
+    Evaluates AI agent security across 8 offline OWASP ASI01-07 and SAFE-MCP
+    Docker attack vectors with Turn-1 tool-manifest SHA-256 pinning, JSON-RPC
+    action traces, and paired clean-twin utility controls.
+  category: security
+  date: 2026-12-21
+  links:
+    github: https://github.com/Tbench-AI/redbox
+    website: https://redbox.tbench.in
